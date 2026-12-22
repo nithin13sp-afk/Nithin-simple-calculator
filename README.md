@@ -5,7 +5,7 @@ simple calculator program using C language.
 
 ## About
 This is a beginner-friendly calculator
-developed using the C programming language.
+developed using the C programming language
 
 ## Operations
 - Addition (+)
